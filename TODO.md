@@ -1,0 +1,15 @@
+- Estrutura da Página (PAT)
+    - Sobre
+    - Contact
+    - Ajude ONGs -> redirect
+    - Home
+- Story Telling (história)
+    - Fluxograma (if's + consequências)
+- Game Design 
+    - Assets
+    - Fases
+        - Usar o fluxograma
+    - Funcionamento (Controles) ( LUCAS, THREEJS BRUNO Simon https://threejs-journey.com/ )
+
+- Netlify (host, infraestrutura)
+- Testes
